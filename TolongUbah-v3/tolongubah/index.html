@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TolongUbah: PDF, dokumen, dan transkrip audio</title>
+<link rel="icon" href="favicon.ico">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/layout.css">
+<script src="https://cloudflare.com" async defer></script>
+</head>
+<body>
+<div class="shell">
+<header class="top"><button id="menu" aria-expanded="false" aria-controls="side">Menu</button><img class="logo" src="assets/logo.png" alt="Logo TolongUbah" width="40" height="40"><a class="brand" href="#">Tolong<span>Ubah</span></a><div class="tools-top"><button id="langBtn" aria-label="Ganti bahasa"></button><button id="themeBtn" aria-label="Ganti tema"></button><button id="soundBtn" aria-label="Efek suara"></button></div></header>
+<div class="side" id="side"><nav id="nav" aria-label="Kategori"></nav></div>
+<main>
+  <input type="search" id="search" placeholder="Cari alat, misalnya pdf ke word" aria-label="Cari alat">
+  <div id="home" class="view">
+    <div class="hero" id="hero"><div><h1>Mau ubah berkas apa?</h1><p>PDF, dokumen, dan audio diproses di perangkat Anda. Pilih alat lalu masukkan berkas.</p><button data-go="pdf2word">PDF ke Word</button><button data-go="transcribe">Transkrip audio</button></div><div class="art" aria-hidden="true"><i></i><i></i></div></div>
+    <div id="catalog"></div>
+    <section id="histBox"><h2>Riwayat konversi</h2><table><thead><tr><th>Berkas</th><th>Alat</th><th>Status</th></tr></thead><tbody id="hist"></tbody></table><button id="wipe">Hapus riwayat</button></section>
+  </div>
+    <div id="about" class="view" hidden>
+    <div class="box"><h2 tabindex="-1">Cerita kami</h2><p>TolongUbah lahir dari kebutuhan sehari-hari saat mengerjakan tugas kuliah dan mengolah berbagai format dokumen serta rekaman suara menjadi teks yang rapi. Banyak alat konversi daring mengharuskan unggah berkas ke server luar, sehingga memakan kuota dan menimbulkan kekhawatiran privasi. Karena itu, TolongUbah dirancang sebagai satu dashboard praktis yang memproses PDF, dokumen kantor, dan transkrip audio langsung di perangkat Anda—cepat, ringan, dan menjaga berkas tetap aman di tangan Anda.</p></div>
+    <div class="box"><h2>Pengembang</h2><div class="profile"><div id="photo" class="photo">Foto Anda</div><div><h3>Nyongki Daku Ali Hary</h3><p>Mahasiswa Program Studi Sistem Informasi asal Sumba, Nusa Tenggara Timur (NTT) yang memiliki minat pada pengembangan aplikasi web, otomasi dokumen, dan solusi digital yang praktis serta menjaga privasi pengguna.</p><div class="contacts" id="contacts"></div></div></div></div>
+  </div>
+
+  <div id="work" class="view" hidden>
+    <div class="box"><button id="back">Kembali</button><h2 id="title" tabindex="-1"></h2><p id="desc"></p>
+      <div id="form"></div>
+      <progress id="bar" hidden aria-label="Kemajuan"></progress><p id="msg" role="status"></p>
+      <div id="out"></div>
+    </div>
+  </div>
+<footer><span>© 2026 TolongUbah</span><span>Kunjungan dan aksi dicatat tanpa nama atau isi berkas.</span><a href="#tentang">Tentang</a></footer>
+</main>
+<aside class="right">
+  <div class="panel"><h3>Rekam langsung</h3><p>Bicara, teksnya muncul saat itu juga.</p><button class="primary" data-go="mic">Buka mikrofon</button></div>
+  <div class="panel"><h3>Audio atau video</h3><p>Unggah rekaman, hasilnya bisa disalin atau diunduh .txt.</p><button class="primary" data-go="transcribe">Unggah rekaman</button></div>
+  <div class="panel"><h3>Dokumen ke .md</h3><p>PDF, Word, Excel, CSV, PPT, dan HTML dalam satu menu.</p><button class="primary" data-go="doc2md">Pilih dokumen</button></div>
+</aside>
+</div>
+<script src="js/config.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/core.js"></script>
+<script src="js/tools/convert.js"></script>
+<script src="js/tools/audio.js"></script>
+<script src="js/tools/pdf.js"></script>
+<script src="js/tools/registry.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/app.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/feedback.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
